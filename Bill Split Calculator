@@ -1,0 +1,12 @@
+print("Bill Split Calculator")
+bill_amount = input()
+tip_percentage = input()
+people = input()
+bill_amount = float(bill_amount)
+tip_percentage = float(tip_percentage)
+people = float(people)
+tip_amount = (tip_percentage / 100) * bill_amount
+total = tip_amount + bill_amount
+print("Total (including tip): "f"${total}")
+amount_per_person = total / people
+print("Each person pays: "f"${amount_per_person}")
